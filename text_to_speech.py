@@ -1,0 +1,1 @@
+from gtts import gTTS\nimport os\n\ndef text_to_speech(text, lang='en', output_file='output.mp3'):\n    tts = gTTS(text=text, lang=lang)\n    tts.save(output_file)\n    print(f'Audio saved as {output_file}')\n\nif __name__ == '__main__':\n    text = 'Hello, this is a simple text to speech conversion!'\n    text_to_speech(text)
